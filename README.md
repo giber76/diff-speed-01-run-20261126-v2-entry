@@ -1,5 +1,9 @@
 # diff-speed-01-run-20261126 — v2 entry
 
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/giber76/diff-speed-01-run-20261126-v2-entry/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/giber76/diff-speed-01-run-20261126-v2-entry/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 Faster drop-in for makefun-diff 1.0.0. Byte-identical patch output to the
 reference on every case checked, at roughly 3x the speed of the v1 entry
 (locally, same-process, against the same practice set).
